@@ -279,6 +279,22 @@ h4 {
   text-align: left;
 }
 
+.project-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.project-subtext {
+  font-size: var(--fs-body-l);
+  line-height: 1.3;
+  text-align: end;
+}
+
+.left .project-subtext {
+  text-align: left;
+}
+
 /* .project-title {
   text-wrap: balance;
   text-align: end;
@@ -312,6 +328,16 @@ h4 {
   background-color: var(--clr-accent);
   border: 0.2rem solid var(--clr-accent);
   color: white;
+}
+
+.cl-21dle {
+  background-color: #291132;
+  border: 0.2rem solid #291132;
+  color: white;
+}
+
+.project-img.cl-21dle {
+  border-color: #176f4b;
 }
 
 .hover:hover {
@@ -465,9 +491,12 @@ h4 {
     flex-direction: column;
     gap: 1em;
     padding-top: 1em;
+    padding-bottom: 1em;
+    height: auto;
   }
   .project-img {
     width: 100%;
+    height: auto;
   }
   .hover:hover .project-img {
     width: 90%;
@@ -477,6 +506,19 @@ h4 {
     height: 50px;
   }
   .section-title {
+    text-align: center;
+  }
+  .project-subtext {
+    font-size: var(--fs-body);
+    text-align: center;
+  }
+  .left .project-subtext {
+    text-align: center;
+  }
+  .project-title {
+    text-align: center;
+  }
+  .left .project-title {
     text-align: center;
   }
   .hero-content {
