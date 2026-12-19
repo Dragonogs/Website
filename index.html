@@ -41,7 +41,7 @@
     />
     <!-- LINKS -->
     <link rel="icon" type="image/x-icon" href="./img/favicon.ico" />
-    <link href="./css/redesign.css" rel="stylesheet" />
+    <link href="./css/redesign.css?v=8" rel="stylesheet" />
     <script
       src="https://kit.fontawesome.com/7a12354e0f.js"
       crossorigin="anonymous"
@@ -129,18 +129,20 @@
       <h3 class="container container-border projects-title section-title">
         Projects
       </h3>
-      <div class="divider container-border"></div>
-      <a
-        href="https://21dle.com"
-        class="hover project-item left cl-21dle popout-container"
-      >
-        <div class="project-text">
-          <h4 class="project-title">21dle</h4>
-          <p class="project-subtext">A daily trivia game</p>
-        </div>
-        <img class="project-img cl-21dle" src="./img/21dle.jpg" />
-      </a>
-      <div class="divider container-border"></div>
+      <ul class="project-list">
+        <li class="project-list-item">
+          <a
+            href="https://21dle.com"
+            class="hover project-item cl-21dle popout-container"
+          >
+            <div class="project-text">
+              <h4 class="project-title">21dle</h4>
+              <p class="project-subtext">A daily trivia game</p>
+            </div>
+            <img class="project-img cl-21dle" src="./img/21dle.jpg" />
+          </a>
+        </li>
+        <li class="project-list-item">
       <a
         href="https://dragonogs.github.io/photography/"
         class="hover project-item popout-container"
@@ -151,10 +153,30 @@
         </div>
         <img class="project-img" src="./img/photography.jpg" />
       </a>
-      <div class="divider container-border"></div>
+        </li>
+        <li class="project-list-item">
+          <div class="hover project-item cl-pory popout-container">
+            <div class="project-text">
+              <h4 class="project-title">
+                <a
+                  class="project-banner-link"
+                  href="https://www.figma.com/design/pbhyYLU3r5UzPjnNiwmUoq?node-id=162-4251"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >Pory Pro redesign</a>
+              </h4>
+              <p class="project-subtext">
+                Brand identity and Website redesign for
+                <a class="project-credit-link" href="https://debauc.us/" target="_blank" rel="noopener noreferrer">debauc.us</a>
+              </p>
+            </div>
+            <img class="project-img cl-pory" src="./img/pory-pro-redesign.png" alt="Pory Pro Pokémon page redesign" />
+          </div>
+        </li>
+        <li class="project-list-item">
       <a
         href="https://diamond-jewellery-react.vercel.app/"
-        class="hover project-item left cl-dj popout-container"
+        class="hover project-item cl-dj popout-container"
       >
         <div class="project-text">
           <h4 class="project-title">Diamond Jewellery</h4>
@@ -165,7 +187,8 @@
           src="./img/diamond-jewellery-image-4.png"
         />
       </a>
-      <div class="divider container-border"></div>
+        </li>
+        <li class="project-list-item">
       <a
         href="./pages/map.html"
         class="hover project-item cl-ecq popout-container"
@@ -176,7 +199,8 @@
         </div>
         <img class="project-img cl-ecq" src="./img/map.jpg" />
       </a>
-      <div class="divider container-border"></div>
+        </li>
+      </ul>
     </section>
     <footer class="footer container container-border">
       <p class="footer-text">Dragonogs | <span class="year">2024</span></p>
